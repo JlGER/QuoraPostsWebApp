@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Single Post in Detail</title>
+  <style>
+    body{
+      background:#f2f2f2;
+      font-family:Arial, sans-serif;
+    }
+    h2{
+      text-align:center;
+      color:#333;
+      margin-top:30px;
+    }
+    p{
+      text-align:center;
+      color:#555;
+      font-size:14px;
+    }
+    .post{
+      background:white;
+      width:300px;
+      margin:20px auto;
+      padding:15px;
+      border:1px solid #ccc;
+    }
+    .user{
+      color:#1a73e8;
+      margin-bottom:5px;
+    }
+    .content{
+      color:#444;
+      font-weight:normal;
+    }
+  </style>
+</head>
+<body>
+  <h2>Here is your post in detail</h2>
+  <p>Post id : <%= post.id %></p>
+  <div class="post">
+    <h3 class="user">@<%=post.username%></h3>
+    <h4 class="content"><%=post.content%></h4>
+  </div>
+</body>
+</html>
